@@ -13,6 +13,9 @@ import numpy as npaldfhsdfhshdflslflskjdf
 def hello1():
     print("I see it Now")
 
+def hello2():
+    print("I am always a One with the Universe)")
+
 def hello():
     print("Hello WOrld!")
     # git status master
