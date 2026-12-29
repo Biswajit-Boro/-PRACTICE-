@@ -1,0 +1,6 @@
+Num1 = int(input("Enter the first number: "))
+Num2 = int(input("Enter the second number: "))
+print(f"Sum of {Num1} and {Num2} is {Num1+Num2}")
+print(f"Diff of {Num1} and {Num2} is {Num1-Num2}")
+print(f"Product of {Num1} and {Num2} is {Num1*Num2}")
+print(f"Quotient of {Num1} and {Num2} is {Num1/Num2}")
