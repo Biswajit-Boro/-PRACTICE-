@@ -4,3 +4,5 @@ passwords.txt
 node_modules/
 !important.log
 mymodule.pyimp.log
+__pycache__/
+*.py[cod]
