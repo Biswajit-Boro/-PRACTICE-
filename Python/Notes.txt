@@ -1,3 +1,5 @@
 __Result = int("45" + 10)
 --TypeError: can only concatenate str (not "int") to str
 
+__def full_name(first, last): || print(full_name("Biswajit" "Boro"))
+--TypeError: full_name() missing 1 required positional argument: 'last'
