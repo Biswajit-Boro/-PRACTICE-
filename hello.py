@@ -19,4 +19,5 @@ def hello2():
 def hello():
     print("Hello WOrld!")
     # git status master
-#temporary
+#temporarydef hello2():
+    print("I am always a One with the Universe)")
