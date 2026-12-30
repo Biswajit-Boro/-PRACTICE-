@@ -9,3 +9,7 @@ __def recursion :  return n%10+sum_of_digits(n//10)||sum_of_digits=1234
 --It keeps the 4 but passes the 123 back to function, so what remains is "4+", 
 --Hence, 4+3+2+1 and then recursion stops using "n==0" to  return 0.
 
+__TypeError: 'module' object is not callable: 
+--You tried to call a module directly like a function with parentheses (e.g., math(5) instead of math.sqrt(5)).
+__RecursionError: maximum recursion depth exceeded:
+--A recursive function kept calling itself too many times without hitting a valid stopping condition (base case), exhausting Python's call stack limit.
