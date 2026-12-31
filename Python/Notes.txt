@@ -1,15 +1,25 @@
-__Result = int("45" + 10)
---TypeError: can only concatenate str (not "int") to str
+1. String and Integer Concatenation
+• Code: Result = int("45" + 10)
+• Error: TypeError: can only concatenate str (not "int") to str
+• Note: Python evaluates "45" + 10 first and fails because a str and an int cannot be joined with +.
 
-__def full_name(first, last): || print(full_name("Biswajit" "Boro"))
---TypeError: full_name() missing 1 required positional argument: 'last'
+2. Missing Positional Argument (Implicit String Concatenation)
+• Code: def full_name(first, last): called with print(full_name("Biswajit" "Boro"))
+• Error: TypeError: full_name() missing 1 required positional argument: 'last'
+• Note: Without a comma, Python merges adjacent strings into a single string ("BiswajitBoro"), leaving last without a value.
 
-__def recursion :  return n%10+sum_of_digits(n//10)||sum_of_digits=1234
---This doesnot means 4(n%10)+123, Since we wraped 123 in function sum_of_digits,
---It keeps the 4 but passes the 123 back to function, so what remains is "4+", 
---Hence, 4+3+2+1 and then recursion stops using "n==0" to  return 0.
+3. Recursion Execution Flow (sum_of_digits(1234))
+• Code: return n % 10 + sum_of_digits(n // 10)
+• Note: This does not mean 4 + 123. Since 123 (n // 10) is wrapped inside sum_of_digits(...), Python keeps 4 + waiting and passes 123 back into the function. This repeats (4 + 3 + 2 + 1) until recursion stops at n == 0, returning 0.
 
-__TypeError: 'module' object is not callable: 
---You tried to call a module directly like a function with parentheses (e.g., math(5) instead of math.sqrt(5)).
-__RecursionError: maximum recursion depth exceeded:
---A recursive function kept calling itself too many times without hitting a valid stopping condition (base case), exhausting Python's call stack limit.
+4. Calling a Module Directly
+• Error: TypeError: 'module' object is not callable
+• Note: You tried to call a module directly like a function with parentheses (e.g., math(5) instead of math.sqrt(5)).
+
+5. Infinite Recursion
+• Error: RecursionError: maximum recursion depth exceeded
+• Note: A recursive function kept calling itself too many times without hitting a valid stopping condition (base case), exhausting Python's call stack limit.
+
+6. Using help() With vs. Without a Docstring
+• Note: If you don't use a docstring ("""...""") to document a function and still call help(), Python displays the basic structural details of that object; if you include a docstring, help() displays your custom docstring underneath its signature.
+
