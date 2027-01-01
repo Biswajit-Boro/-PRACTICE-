@@ -21,3 +21,23 @@ numbers = [i for i in range(1,11)]
 print(numbers)
 print(numbers[:3])
 print(numbers[-3:])
+
+
+# Start with numbers = [5, 2, 9, 1, 7] and do the following:
+
+# Sort the list in ascending order.
+# Append the number 10 to the list.
+# Remove the number 2 from the list.
+
+numbers1 = [5,2,9,1,7]
+numbers1.sort()   #numbers.sort() changes the existing list in place. Returns: None. So print(numbers.sort()) prints
+print(numbers1)
+numbers1.append(10)
+print(numbers1)
+numbers1.remove(2)
+print(numbers1)
+
+# Create a list names = ["Alice", "Bob", "Charlie"] and use the insert() method to add "David" at index 1.
+names = ["Alice", "Bob", "Charlie"]
+names.insert(1,"David")
+print(names)
